@@ -1,6 +1,6 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
 ---
@@ -77,3 +77,13 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+- #1 Run log reader (`src/digest/`)
+- #2 Digest HTML page (`GET /digest/:night`)
+- #3 Digest JSON API (`GET /api/digest/:night`)
+- #4 Status board links to digests
+- #5 Route tests for digest page and JSON
+- #6 Publish public HTML preview
+- #7 Clean up lane marker and archive plan
